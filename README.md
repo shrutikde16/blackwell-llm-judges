@@ -3,6 +3,8 @@
 **Using LLMs as step-level judges of math problem solving**
 Shrutik De | Blackwell Scholars Research Program, UIUC | Summer 2026
 
+(slides are the first document)
+
 ## Why I did this
 
 If we want LLMs to help oversee other AI systems, we need to know when we can trust their judgment. A judge that doesn't line up with human ratings could approve flawed reasoning. So I tested how closely 8 LLM judges matched my own ratings on individual reasoning steps.
